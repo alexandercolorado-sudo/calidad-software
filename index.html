@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Final - Calidad de Software</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            background-color: #f3f3f3;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #5c5c5c;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            background-color: #dcdcdc;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #333;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #bfbfbf;
+        }
+
+        section {
+            background-color: #fff;
+            margin: 30px auto;
+            padding: 25px;
+            max-width: 900px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #5c5c5c;
+            margin-bottom: 10px;
+        }
+
+        .calculadora {
+            background-color: #e9e9e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+        }
+
+        input[type="number"] {
+            width: 60px;
+            padding: 5px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #5c5c5c;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #444;
+        }
+
+        .resultado {
+            margin-top: 10px;
+            font-weight: bold;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Calidad de Software</h1>
+    <p>Proyecto Final - Entorno Educativo</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#normas">Normas</a>
+    <a href="#modelos">Modelos</a>
+    <a href="#estandares">Estándares</a>
+    <a href="#codigo">Código</a>
+    <a href="#pruebas">Pruebas</a>
+    <a href="#conclusiones">Conclusiones</a>
+</nav>
+
+<section id="inicio">
+    <h2>¿Qué es la Calidad de Software?</h2>
+    <p>
+        La calidad de software garantiza que un sistema cumpla con los requisitos del usuario,
+        sea confiable, eficiente y fácil de mantener. En entornos educativos, fomenta las buenas
+        prácticas y la mejora continua en el desarrollo de proyectos.
+    </p>
+</section>
+
+<section id="normas">
+    <h2>Normas</h2>
+    <p>
+        Las normas como ISO/IEC 25010 e ISO 9001 definen criterios claros para medir la calidad del software.
+        Estas guían el proceso de desarrollo y aseguran que el producto cumpla con los estándares internacionales.
+    </p>
+</section>
+
+<section id="modelos">
+    <h2>Modelos</h2>
+    <p>
+        Los modelos como CMMI, SPICE e ISO/IEC 12207 ayudan a evaluar la madurez de los procesos de desarrollo.
+        Permiten identificar áreas de mejora y fortalecer la capacidad de producir software de alta calidad.
+    </p>
+</section>
+
+<section id="estandares">
+    <h2>Estándares</h2>
+    <p>
+        Los estándares proporcionan lineamientos técnicos y de documentación que garantizan
+        la interoperabilidad, la seguridad y la confiabilidad del software a lo largo del tiempo.
+    </p>
+</section>
+
+<section id="codigo">
+    <h2>Código y Programación</h2>
+    <p>
+        Aplicar buenas prácticas en el código fuente, como el uso de variables descriptivas,
+        comentarios claros, control de versiones y pruebas unitarias, mejora la comprensión y el mantenimiento.
+    </p>
+
+    <pre style="background:#f1f1f1; padding:10px; border-radius:5px; overflow-x:auto;">
+// Ejemplo de código limpio y legible
+function calcularPromedio(valores) {
+    let suma = 0;
+    for (let v of valores) suma += v;
+    return (suma / valores.length).toFixed(2);
+}
+console.log("Promedio:", calcularPromedio([4.5, 5, 3.8, 4.9]));
+    </pre>
+</section>
+
+<section id="pruebas">
+    <h2>Pruebas y Evaluación</h2>
+    <p>
+        Las pruebas son esenciales para verificar que el software cumple los requisitos esperados.
+        Existen pruebas unitarias, de integración, de rendimiento y de aceptación. Detectar fallos
+        a tiempo ahorra recursos y mejora la calidad final.
+    </p>
+
+    <div class="calculadora">
+        <h3>Evaluación de Calidad</h3>
+        <p>Califica cada aspecto (de 0 a 5):</p>
+
+        <label>Usabilidad:</label><input type="number" id="usabilidad" min="0" max="5" step="0.1"><br>
+        <label>Confiabilidad:</label><input type="number" id="confiabilidad" min="0" max="5" step="0.1"><br>
+        <label>Eficiencia:</label><input type="number" id="eficiencia" min="0" max="5" step="0.1"><br>
+        <label>Mantenibilidad:</label><input type="number" id="mantenibilidad" min="0" max="5" step="0.1"><br>
+
+        <button onclick="calcular()">Calcular Promedio</button>
+        <div class="resultado" id="resultado"></div>
+    </div>
+</section>
+
+<section id="conclusiones">
+    <h2>Conclusiones y Recomendaciones</h2>
+    <p>
+        Aplicar criterios de calidad mejora la fiabilidad y sostenibilidad de los sistemas.
+        En proyectos educativos, refuerza la responsabilidad técnica y la búsqueda constante
+        de mejora continua.
+    </p>
+    <p><b>Recomendación:</b> Integrar pruebas y revisión de calidad en cada etapa del desarrollo.</p>
+</section>
+
+<script>
+    function calcular() {
+        let u = parseFloat(document.getElementById('usabilidad').value) || 0;
+        let c = parseFloat(document.getElementById('confiabilidad').value) || 0;
+        let e = parseFloat(document.getElementById('eficiencia').value) || 0;
+        let m = parseFloat(document.getElementById('mantenibilidad').value) || 0;
+
+        let promedio = (u + c + e + m) / 4;
+        document.getElementById('resultado').innerHTML =
+            `Calificación final de calidad: <b>${promedio.toFixed(2)}</b> / 5`;
+    }
+</script>
+
+</body>
+</html>
